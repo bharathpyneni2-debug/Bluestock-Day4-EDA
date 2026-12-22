@@ -1,0 +1,13 @@
+BLUESTOCK DAY 4 - 10 KEY EDA FINDINGS
+=======================================================
+
+1. A total of 10 CSV datasets were loaded for mutual fund analysis.
+2. The combined datasets contain 87,533 rows.
+3. Total missing values across datasets: 12.
+4. Total duplicate rows across datasets: 0.
+5. NAV dataset contains 46,000 records for scheme-level performance analysis.
+6. AUM dataset contains 90 records for fund house growth analysis.
+7. SIP dataset contains 48 monthly records.
+8. Investor dataset contains 32,778 records for demographic and geographic analysis.
+9. Portfolio dataset contains 322 holding records for sector analysis.
+10. Visualizations were generated wherever the required datasets and columns were available. Review the charts before drawing investment conclusions.

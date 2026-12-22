@@ -1,0 +1,11 @@
+Finding_Number,EDA_Finding
+1,The NAV dataset contains daily NAV records for mutual fund schemes.
+2,Daily NAV returns were used to study relationships between schemes.
+3,Benchmark indices were compared using their closing values.
+4,AUM was analyzed across available fund houses and periods.
+5,Monthly SIP inflow trends were examined.
+6,Category-wise inflows were visualized using a heatmap.
+7,Investor age-group distribution was examined.
+8,Investor gender distribution was examined.
+9,Geographic investment patterns were analyzed using state and city-tier data.
+10,Folio growth and portfolio sector allocation were visualized.
